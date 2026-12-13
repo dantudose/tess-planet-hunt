@@ -1,0 +1,10 @@
+[project]
+name = "tesspipe"
+version = "0.1.0"
+description = "Conservative TESS transit search and vetting pipeline"
+requires-python = ">=3.11"
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["tesspipe"]

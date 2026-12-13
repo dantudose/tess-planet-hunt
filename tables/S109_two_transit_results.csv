@@ -1,0 +1,15 @@
+tic,tmag,ctoi,spoc_P,spoc_depth_ppm,spoc_ntr,cat,label,P,sde,snr,ntr,depth_ppm,rp_earth,fails,flags,fpp,nfpp,spoc_match,known
+43604910,10.56,False,14.778,2299,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,1.48161,6.8,29.9,14,3897.0,,,,,,,
+55440696,10.5,False,6.146,2176,2,LIKELY NEARBY FALSE POSITIVE,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.58 > 0.1, FPP=0.59)  |  not in ExoFOP TOI/CTOI lists (local copy)",6.142064034577139,11.211560635886771,12.724392364447876,2,1892.5689613476193,3.8081751375567663,,unresolved_neighbours,0.5868475138879179,0.5762889201823522,True,False
+55440697,10.3,False,12.274,1860,2,FALSE POSITIVE,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),6.147571766277057,11.139299422890497,12.418805848080542,2,1678.9598325683176,3.7137345224119853,pixel_centroid,unresolved_neighbours,,,True,False
+154679055,16.2,False,13.291,107672,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,13.09157,6.1,6.0,2,89045.0,,,,,,,
+180731211,9.64,False,7.971 / 15.940,8349 / 7720,4 / 2,FALSE POSITIVE,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",7.965297728685171,13.166382167276854,50.93998982760095,4,102887.49979810533,67.53123434748684,"secondary,radius","shape,density,binarity",,,True,False
+180731211,9.64,False,7.971 / 15.940,8349 / 7720,4 / 2,UNRELIABLE,UNRELIABLE: likely stellar variability (same-period dips at other phases)  |  not in ExoFOP TOI/CTOI lists (local copy),0.6095025454874007,9.420126425421662,9.813205356957736,34,723.1535716674343,5.721177069468563,variability,"radius,density,binarity",,,False,False
+192525580,9.6,False,13.514,2146,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,8.57292,4.5,11.1,3,596.0,,,,,,,
+405398910,9.41,False,12.948,3382,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,12.970786752183217,10.305921177344068,18.697893669809186,1,1578.219595641306,,,,,,,
+439870250,16.13,False,13.751,169584,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,11.841926282151297,13.227244128253291,41.85579049168208,1,435339.1932651648,,,,,,,
+439902212,12.6,True,12.013,13343,2,LARGE COMPANION,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.016 (above 1% validation threshold)  |  not in ExoFOP TOI/CTOI lists (local copy)",12.020396078673466,13.140364157767095,20.62370470966038,2,12069.782241178887,13.682266285355723,,,0.016081918357451076,0.0,True,False
+457167288,11.71,False,9.129 / 13.456,10889 / 9086,3 / 2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,0.82171,7.9,26.2,23,19316.0,,,,,,,
+649603508,18.54,False,15.090,288563,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,4.42908,5.2,3.4,6,615226.0,,,,,,,
+649802781,17.66,False,8.669,355069,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,8.6807,5.3,9.3,2,286917.0,,,,,,,
+709311511,17.93,False,13.128,383421,2,NO DETECTION,no signal above SDE 9 / SNR 7.1 with >= 3 transits,13.12085,6.6,7.4,2,330460.0,,,,,,,

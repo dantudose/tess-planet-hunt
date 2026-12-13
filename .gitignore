@@ -1,0 +1,7 @@
+# Downloads (tens of GB, all public) and per-star run output
+data/
+results/
+.venv/
+*.egg-info/
+__pycache__/
+.DS_Store

@@ -1,0 +1,36 @@
+kind                          impostor  planet  All
+cat                                                
+FALSE POSITIVE                     150       0  150
+INCOMPLETE                           4       1    5
+LARGE COMPANION                      1      34   35
+LIKELY NEARBY FALSE POSITIVE         5       5   10
+NO MATCHING DETECTION               82      45  127
+PLANET CANDIDATE                     1      12   13
+UNRELIABLE                           2       1    3
+WEAK PLANET CANDIDATE                5       2    7
+All                                250     100  350
+
+=== GATE v3
+validity: 55 planets (need 40), 168 impostors (need 100) -> OK
+G1 planets kept: 49/55 = 89.1% (95% 77.8%-95.9%), need >= 90% -> FAIL
+G2 impostors PLANET/LARGE/INCOMPLETE: 6/168 = 3.6% (95% 1.3%-7.6%), need <= 10% -> PASS
+G3 small planets PLANET/WEAK: 12/12 = 100.0% (95% 73.5%-100.0%), need >= 50% -> PASS
+not vetted: 0 -> VERDICT: FAIL
+
+for information: impostors labelled PLANET CANDIDATE only: 1
+lost planets:
+       tic                                                                                                                                           label
+232038798                     LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.45 > 0.1, FPP=0.58)  |  ALREADY KNOWN: 1909.01 [KP]
+259172249                     LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.13 > 0.1, FPP=0.16)  |  ALREADY KNOWN: 5218.01 [CP]
+269269546 LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.35 > 0.1, FPP=0.62)  |  ALREADY KNOWN: 4488.01 [KP], 269269546.01 [nan]
+386259537                                                       UNRELIABLE: likely systematic or variability (robustness)  |  ALREADY KNOWN: 1932.01 [KP]
+138359318                     LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.50 > 0.1, FPP=1.00)  |  ALREADY KNOWN: 4448.01 [KP]
+ 27916356  LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.16 > 0.1, FPP=0.48)  |  ALREADY KNOWN: 3534.01 [KP], 27916356.01 [nan]
+leaked impostors:
+       tic       rp                                                                                                                                                                                                                                                                                                                                 label
+381979901 1.380935 INCOMPLETE: passes the tests that ran, but missing TRICERATOPS with flags (secondary); large companion; TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  NOT CHECKED: density  |  ALREADY KNOWN: 1085.01 [APC]
+143669444      NaN                                                                                                                                                         INCOMPLETE: passes the tests that ran, but missing TRICERATOPS and stellar radius  |  NOT CHECKED: radius, density, TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+ 96246348 1.000071                                                                                                                                              INCOMPLETE: passes the tests that ran, but missing TRICERATOPS with flags (density, unresolved_neighbours); large companion  |  NOT CHECKED: TRICERATOPS  |  ALREADY KNOWN: 1014.01 [FP]
+318357083 1.552872                                                    LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass) with flags (secondary, binarity); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 318357083.01 [nan]
+387259626 1.684112                                                                                                                                                 INCOMPLETE: passes the tests that ran, but missing TRICERATOPS with flags (secondary, binarity); large companion  |  NOT CHECKED: pixel, TRICERATOPS  |  ALREADY KNOWN: 1455.01 [APC]
+272672133 0.512270                                                                                                                                                                                                                               PLANET CANDIDATE; TRICERATOPS FPP=0.093 (above 1% validation threshold)  |  ALREADY KNOWN: 1765.01 [PC]

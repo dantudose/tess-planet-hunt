@@ -1,0 +1,351 @@
+tic,sector,kind,label,cat,rp
+279177746,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+273042650,75,impostor,WEAK PLANET CANDIDATE with flags (shape); large companion; TRICERATOPS FPP=0.88 > 0.5 disfavours a planet  |  not in ExoFOP TOI/CTOI lists (local copy),WEAK PLANET CANDIDATE,1.9050433984743256
+194132691,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.499487379724549
+55746262,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+32000625,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,3.292018834698804
+329289186,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,5.652540651930897
+256865831,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.7881338895234156
+102734241,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+271596290,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+381979901,61,impostor,"INCOMPLETE: passes the tests that ran, but missing TRICERATOPS with flags (secondary); large companion; TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  NOT CHECKED: density  |  ALREADY KNOWN: 1085.01 [APC]",INCOMPLETE,1.380935160311433
+202295392,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,32.36230422829672
+391903064,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+141205978,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.079 (above 1% validation threshold)  |  ALREADY KNOWN: 3862.01 [CP],PLANET CANDIDATE,0.5563212573791325
+134200185,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+69356857,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.033 (above 1% validation threshold)  |  ALREADY KNOWN: 5232.01 [CP]",LARGE COMPANION,1.2152813294915612
+349308842,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,2.700607432660976
+349642881,61,impostor,"WEAK PLANET CANDIDATE with flags (secondary, shape, unresolved_neighbours); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)",WEAK PLANET CANDIDATE,
+28304399,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.2900687099034438
+55369219,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.254566434852702
+275537496,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,12.7813065293514
+19193162,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+63644417,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.6528576857328218
+146836153,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 2879.01 [FP]",FALSE POSITIVE,3.5479603211923503
+12673900,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,27.28680858698066
+38680052,61,impostor,WEAK PLANET CANDIDATE with flags (shape); large companion; TRICERATOPS FPP=0.69 > 0.5 disfavours a planet  |  ALREADY KNOWN: 2208.01 [FP],WEAK PLANET CANDIDATE,1.7051371911633808
+25155310,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.028 (above 1% validation threshold)  |  ALREADY KNOWN: 114.01 [KP]",LARGE COMPANION,0.9575016716217493
+351297515,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,7.941836700465162
+193545446,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.251414372635026
+386437695,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.8736685416856
+33834253,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,21.047363718769283
+118313102,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+229910746,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.334680451313858
+239332587,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.018 (above 1% validation threshold)  |  ALREADY KNOWN: 4481.01 [CP],PLANET CANDIDATE,0.12955743989735585
+340135575,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+348755728,61,planet,"PLANET CANDIDATE; TRICERATOPS FPP=0.009 (above 1% validation threshold)  |  ALREADY KNOWN: 1883.01 [CP], 348755728.01 [nan]",PLANET CANDIDATE,0.49616655245235186
+149918151,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 3846.01 [KP]",LARGE COMPANION,1.1037424376041374
+48191564,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.7330864717401537
+252479260,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0005 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 1771.01 [KP]",LARGE COMPANION,1.0690726246358353
+219780464,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (odd_even)  |  ALREADY KNOWN: 219780464.01 [nan],FALSE POSITIVE,2.794948681612359
+382069441,61,impostor,UNRELIABLE: likely systematic or variability (robustness)  |  not in ExoFOP TOI/CTOI lists (local copy),UNRELIABLE,0.833073358870111
+278956474,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,4.449141904971697
+54637745,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+255587619,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.81002465460813
+166190643,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+232038798,61,planet,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.45 > 0.1, FPP=0.58)  |  ALREADY KNOWN: 1909.01 [KP]",LIKELY NEARBY FALSE POSITIVE,1.6593250457947035
+80659292,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+286099128,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.356 (above 1% validation threshold)  |  ALREADY KNOWN: 3422.01 [KP]",LARGE COMPANION,1.2330338828792715
+362259855,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+271999940,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+219175972,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+349480507,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,14.468519924026042
+268159158,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+138650903,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,5.2585167057135065
+273885188,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,274.86118043580655
+233006806,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,2.706660329263906
+308404140,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+141622065,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+123309556,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+150101799,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (odd_even)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.3943311246904029
+17129975,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  ALREADY KNOWN: 6969.01 [FP], 6969.02 [PC], 17129975.01 [nan]",FALSE POSITIVE,1.1004077782265285
+270468559,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.039 (above 1% validation threshold)  |  ALREADY KNOWN: 571.01 [KP]",LARGE COMPANION,1.094475071736314
+233390838,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 1341.01 [FP]",FALSE POSITIVE,2.7960793928361745
+307210830,61,planet,"PLANET CANDIDATE; TRICERATOPS FPP=0.034 (above 1% validation threshold)  |  ALREADY KNOWN: 175.01 [CP], 175.02 [CP]",PLANET CANDIDATE,0.12454338120715189
+19342878,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 6101.01 [CP], 19342878.01 [nan]",LARGE COMPANION,1.352544049515529
+122785299,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+142618244,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,3.067188120080107
+134537478,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.204 (above 1% validation threshold)  |  ALREADY KNOWN: 501.01 [KP]",LARGE COMPANION,1.6180211912984863
+278895603,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+259172249,75,planet,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.13 > 0.1, FPP=0.16)  |  ALREADY KNOWN: 5218.01 [CP]",LIKELY NEARBY FALSE POSITIVE,0.8431272475800373
+260161144,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,11.242116506482152
+295807723,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  ALREADY KNOWN: 5246.01 [FP],FALSE POSITIVE,1.2025569784179235
+269269546,75,planet,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.35 > 0.1, FPP=0.62)  |  ALREADY KNOWN: 4488.01 [KP], 269269546.01 [nan]",LIKELY NEARBY FALSE POSITIVE,1.2076466445475806
+149473467,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.111543850759336
+255565860,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,5.445435232897127
+142308209,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,2.9193848282386403
+329248002,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,7.727193304481817
+38603673,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+366411016,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+149349867,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+377192659,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,14.710437006950379
+309627556,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.956044386151646
+21126323,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,11.853008253836919
+138888894,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+219096494,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (odd_even)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.45532093842623833
+420112589,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+143669444,61,impostor,"INCOMPLETE: passes the tests that ran, but missing TRICERATOPS and stellar radius  |  NOT CHECKED: radius, density, TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)",INCOMPLETE,
+31511621,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+89510024,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 1160.01 [FP],FALSE POSITIVE,
+142791832,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.659157706769262
+150031040,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+468987719,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.499 (above 1% validation threshold)  |  ALREADY KNOWN: 491.01 [KP]",LARGE COMPANION,1.2751617443331824
+147102369,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,11.316739958903351
+231972938,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.237952206015872
+41998476,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.81300491254094
+441806350,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,5.811088604511274
+122707747,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+138361973,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (odd_even)  |  ALREADY KNOWN: 1166.01 [FP],FALSE POSITIVE,0.2859651537522281
+198390247,75,planet,PLANET CANDIDATE with flags (unresolved_neighbours); TRICERATOPS FPP=0.052 (above 1% validation threshold)  |  ALREADY KNOWN: 1453.01 [CP],PLANET CANDIDATE,0.16135712355663212
+261105201,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+236714379,75,impostor,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.10 > 0.1, FPP=0.97)  |  ALREADY KNOWN: 1254.01 [APC]",LIKELY NEARBY FALSE POSITIVE,1.1365986549204559
+238162238,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,4.02962206694005
+441739153,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.190282109154344
+229687624,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+17451194,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,95.19592244975124
+85711393,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.1041540352672718
+67247610,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 3528.01 [FP],FALSE POSITIVE,
+59859387,61,impostor,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.72 > 0.1, FPP=1.00)  |  ALREADY KNOWN: 1881.01 [FP], 59859387.01 [nan]",LIKELY NEARBY FALSE POSITIVE,0.48804272801751436
+289722957,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,16.911092173603407
+313408643,75,impostor,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.81 > 0.1, FPP=0.82)  |  ALREADY KNOWN: 3533.01 [FP]",LIKELY NEARBY FALSE POSITIVE,
+158388163,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.076 (above 1% validation threshold)  |  ALREADY KNOWN: 4445.01 [KP], 158388163.01 [nan]",LARGE COMPANION,0.8620319391690408
+141268467,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  ALREADY KNOWN: 141268467.01 [nan], 141268467.02 [nan]",FALSE POSITIVE,11.112864723835386
+294092966,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+229751802,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+233087860,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.067 (above 1% validation threshold)  |  NOT CHECKED: binarity  |  ALREADY KNOWN: 1184.01 [CP],PLANET CANDIDATE,0.19526230643512835
+127476180,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+134522557,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+32050581,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,4.347786991834335
+119058688,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+148920245,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,
+278866211,61,impostor,WEAK PLANET CANDIDATE with flags (shape); large companion; TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  ALREADY KNOWN: 189.01 [FP],WEAK PLANET CANDIDATE,1.9704283047386348
+193391232,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,22.503536031050015
+232632890,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 232632890.01 [nan]",FALSE POSITIVE,4.543881128901823
+198555959,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,6.862416322515913
+293954617,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+260708537,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+159054620,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+129268651,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+409794137,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+48356677,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+233569141,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+55524055,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 55524055.01 [nan], 55524055.02 [nan]",FALSE POSITIVE,3.8440440737953816
+288735205,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 1259.01 [CP]",LARGE COMPANION,1.1139819359303806
+219852882,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+26583436,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+467294853,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,5.951046170056522
+276162169,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+417931300,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+271424111,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+391949880,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+268042363,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+158170594,75,planet,WEAK PLANET CANDIDATE with flags (unresolved_neighbours); large companion; TRICERATOPS FPP=0.54 > 0.5 disfavours a planet  |  ALREADY KNOWN: 1240.01 [KP],WEAK PLANET CANDIDATE,1.234922297331458
+137906197,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+281341249,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+148274098,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,23.27364392923635
+341544930,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 1182.01 [FP]",FALSE POSITIVE,2.467975136605747
+349907707,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,16.47648078677372
+300812741,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+424865156,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.032 (above 1% validation threshold)  |  ALREADY KNOWN: 1265.01 [KP]",LARGE COMPANION,1.4769971366898744
+145586291,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.3414734231719967
+270604417,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass) with flags (binarity); TRICERATOPS FPP=0.0003 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 2543.01 [CP]",LARGE COMPANION,0.9984520512709999
+141978095,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+28230919,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.057 (above 1% validation threshold)  |  ALREADY KNOWN: 1144.01 [KP],PLANET CANDIDATE,0.4455364944656736
+193545440,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+260502102,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 260502102.01 [nan], 260502102.02 [nan]",FALSE POSITIVE,4.90053101156902
+232982938,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+453431591,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.1028775188289144
+202442982,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.33898989502557103
+151483286,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0038 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 2818.01 [CP], 151483286.01 [nan]",LARGE COMPANION,1.2333699271102798
+198242678,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,27.036835860948653
+150151262,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+302668828,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.578148313062131
+156758188,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.474097149111298
+263930790,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+219875976,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+99869022,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+41536849,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+233546272,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.1344661467978718
+150030205,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+199549116,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+30034081,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,14.662831039054371
+452845139,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.1314357821345307
+11111899,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 1313.01 [FP],FALSE POSITIVE,0.3984174836985087
+238162973,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+167795859,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,7.326505841870151
+299091036,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+178367144,61,planet,"INCOMPLETE: passes the tests that ran, but missing TRICERATOPS; large companion  |  NOT CHECKED: pixel, TRICERATOPS  |  ALREADY KNOWN: 966.01 [KP]",INCOMPLETE,1.4084027233927778
+260536927,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+356919658,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  ALREADY KNOWN: 1863.01 [FP], 356919658.01 [nan]",FALSE POSITIVE,0.5143880919823527
+299158887,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.444 (above 1% validation threshold)  |  ALREADY KNOWN: 1554.01 [KP],PLANET CANDIDATE,0.6051799982011555
+415345299,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.36364873175810125
+140084919,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,4.535169819077735
+341193555,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+279156705,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+256512446,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+391902612,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,27.762459296014562
+184947995,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,4.2625401104030995
+271596225,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+13349647,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.189 (above 1% validation threshold)  |  ALREADY KNOWN: 567.01 [KP]",LARGE COMPANION,1.213407000742647
+55748194,75,impostor,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.58 > 0.1, FPP=0.76)  |  ALREADY KNOWN: 3885.01 [FP]",LIKELY NEARBY FALSE POSITIVE,1.063384903041515
+437212966,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,6.144993172285532
+224303753,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+138968089,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+424461577,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+142979644,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.9438628285502624
+382517745,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+123495874,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.056 (above 1% validation threshold)  |  ALREADY KNOWN: 2176.01 [KP], 123495874.01 [nan]",LARGE COMPANION,1.1565340535113964
+229585356,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.726768124640834
+158113583,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,6.133464533015804
+359675849,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.8474799452824167
+147950620,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.277 (above 1% validation threshold)  |  ALREADY KNOWN: 1194.01 [CP],PLANET CANDIDATE,0.7913195483718791
+279741379,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+312230566,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.9507987507132336
+138505004,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,10.442700702715172
+62530991,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 2585.01 [FP],FALSE POSITIVE,0.16662991856459852
+179317684,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.029 (above 1% validation threshold)  |  ALREADY KNOWN: 163.01 [CP]",LARGE COMPANION,1.2928686908667384
+261136311,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,15.120511411880974
+258510872,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.065 (above 1% validation threshold)  |  ALREADY KNOWN: 1885.01 [CP], 258510872.01 [nan]",LARGE COMPANION,1.331539163604086
+350293646,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+348835438,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.009 (above 1% validation threshold)  |  ALREADY KNOWN: 2669.01 [CP], 348835438.01 [nan]",LARGE COMPANION,1.4469935065126287
+377912676,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  ALREADY KNOWN: 377912676.01 [nan],FALSE POSITIVE,25.744605087944844
+141333573,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,10.65802812064706
+355867695,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+175182754,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,11.03489744927322
+167792080,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+150098860,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+15682927,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+352762746,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,20.874794670465043
+12494582,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,48.0543540046239
+399956873,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 5283.01 [FP],FALSE POSITIVE,0.82756281194224
+353894978,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,11.077027348665617
+193336820,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.083 (above 1% validation threshold)  |  ALREADY KNOWN: 4491.01 [CP],PLANET CANDIDATE,0.1766314234209914
+349827430,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+26584326,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+300446210,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+232634196,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+230069712,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,9.884963376887542
+279089927,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+287351976,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (radius)  |  ALREADY KNOWN: 287351976.01 [nan], 287351976.02 [nan]",FALSE POSITIVE,15.664710096861088
+232030067,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,2.946289529648306
+56023695,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,214.53867558115718
+150388753,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+95867802,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,17.597514630910176
+233282561,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+66602813,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.522959195941432
+258801269,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+157273321,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,20.95389681148332
+157528286,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+149603524,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 102.01 [KP]",LARGE COMPANION,1.296787091534936
+96246348,61,impostor,"INCOMPLETE: passes the tests that ran, but missing TRICERATOPS with flags (density, unresolved_neighbours); large companion  |  NOT CHECKED: TRICERATOPS  |  ALREADY KNOWN: 1014.01 [FP]",INCOMPLETE,1.0000705753329378
+229510866,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 1181.01 [CP]",LARGE COMPANION,1.4516670496462907
+92776364,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+141127435,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+84628518,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,2.233576269463643
+350995812,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+101011575,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+29777922,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+316333039,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+92783821,75,impostor,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.44 > 0.1, FPP=0.49)  |  ALREADY KNOWN: 1336.01 [FP]",LIKELY NEARBY FALSE POSITIVE,0.6148936937448566
+274347939,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,18.966827811372987
+386259537,61,planet,UNRELIABLE: likely systematic or variability (robustness)  |  ALREADY KNOWN: 1932.01 [KP],UNRELIABLE,1.3968429739754182
+161685680,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,4.391249984924128
+271799457,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+142109430,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+293954660,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.859061195283727
+185980914,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+38846515,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.063 (above 1% validation threshold)  |  ALREADY KNOWN: 106.01 [KP]",LARGE COMPANION,1.407970229342364
+101929303,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 1171.01 [FP]",FALSE POSITIVE,4.4758127691545795
+160472514,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+229781583,75,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.028 (above 1% validation threshold)  |  ALREADY KNOWN: 1245.01 [CP],PLANET CANDIDATE,0.22900336696095996
+350030939,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,5.538362418408903
+138359318,75,planet,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.50 > 0.1, FPP=1.00)  |  ALREADY KNOWN: 4448.01 [KP]",LIKELY NEARBY FALSE POSITIVE,2.033701691779903
+260192157,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (odd_even)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.2780844321715534
+300871545,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 184.01 [FP]",FALSE POSITIVE,2.148512240188371
+231077395,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+69679391,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 1151.01 [KP]",LARGE COMPANION,1.8061655221616317
+199688472,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  ALREADY KNOWN: 1292.01 [FP]",FALSE POSITIVE,4.73162001761008
+262614966,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+271893367,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0073 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 150.01 [CP]",LARGE COMPANION,1.25301289705206
+108939482,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 4217.01 [FP],FALSE POSITIVE,0.9964555041583526
+349156098,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.3348762022833884
+233684822,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+237222864,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+167722431,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,9.299711299826278
+199688409,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.609708519110669
+318357083,75,impostor,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass) with flags (secondary, binarity); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 318357083.01 [nan]",LARGE COMPANION,1.5528717403955472
+455178154,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+138726174,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+114103134,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+138951779,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,32.487377574533284
+329246824,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+224297258,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+196286587,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 592.01 [FP],FALSE POSITIVE,0.7884359564841368
+352011875,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+394131772,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,
+350297040,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+27916356,75,planet,"LIKELY NEARBY FALSE POSITIVE: TRICERATOPS favours a nearby star (NFPP=0.16 > 0.1, FPP=0.48)  |  ALREADY KNOWN: 3534.01 [KP], 27916356.01 [nan]",LIKELY NEARBY FALSE POSITIVE,1.1804855228357458
+393344055,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,17.450477258998525
+299161524,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+417734853,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+364392434,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+348538431,61,impostor,WEAK PLANET CANDIDATE with flags (shape); large companion; TRICERATOPS FPP=0.89 > 0.5 disfavours a planet  |  ALREADY KNOWN: 507.01 [PC],WEAK PLANET CANDIDATE,1.9441385165669802
+339672028,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+349972412,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+298734307,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,11.493356310154347
+375059587,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+167891342,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,8.551092230994346
+47762157,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.6854643415687525
+167086201,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,10.741669229931514
+308991822,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 308991822.01 [nan], 308991822.02 [nan]",FALSE POSITIVE,6.027330023538599
+269696438,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.861991726517171
+231973885,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,21.82398798124517
+186544053,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+170102285,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 477.01 [KP]",LARGE COMPANION,1.121452430912095
+274198407,75,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+364628248,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.314558039196754
+106114491,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+229503517,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (odd_even)  |  ALREADY KNOWN: 229503517.01 [nan],FALSE POSITIVE,0.5497192399980415
+22529346,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 495.01 [KP]",LARGE COMPANION,1.8098429237165452
+30312676,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  ALREADY KNOWN: 817.01 [FP],FALSE POSITIVE,5.736424906563281
+373576942,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 3525.01 [FP]",FALSE POSITIVE,3.9548840950721726
+452866790,61,planet,PLANET CANDIDATE; TRICERATOPS FPP=0.042 (above 1% validation threshold)  |  ALREADY KNOWN: 488.01 [CP],PLANET CANDIDATE,0.11862431447356706
+388104525,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 112.01 [KP]",LARGE COMPANION,1.2617114118263115
+300710077,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+114547549,61,impostor,"UNRELIABLE: likely systematic or variability (per_transit, robustness)  |  not in ExoFOP TOI/CTOI lists (local copy)",UNRELIABLE,1.102231993451745
+388086679,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,10.081687787435072
+278678404,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,
+22937402,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+260609205,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  ALREADY KNOWN: 219.01 [FP]",FALSE POSITIVE,2.7790828342980847
+306773020,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+366568760,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+155884449,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.3533496106917343
+312899686,75,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 5266.01 [FP],FALSE POSITIVE,0.8782384499920743
+300324638,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,11.056232456090367
+236537131,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,6.374350458183423
+307085577,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (secondary, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,3.005858919812067
+257060897,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0005 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 4138.01 [CP], 257060897.01 [nan]",LARGE COMPANION,1.5705005192886263
+309658221,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  ALREADY KNOWN: 309658221.01 [nan], 309658221.02 [nan]",FALSE POSITIVE,7.355004041001376
+22766107,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,0.8597380363321896
+30313682,61,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,8.18595217288168
+294092960,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,6.535847542589925
+232965249,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.928091809322142
+271042217,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.491 (above 1% validation threshold)  |  ALREADY KNOWN: 4428.01 [KP], 271042217.01 [nan]",LARGE COMPANION,1.3856910955719026
+131581522,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  ALREADY KNOWN: 2816.01 [FP],FALSE POSITIVE,0.8519616169971652
+260370473,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,5.886962447686069
+399860444,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 2140.01 [KP], 399860444.01 [nan]",LARGE COMPANION,1.2273191948945246
+165310952,75,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,28.671334188619007
+55650590,61,planet,NO MATCHING DETECTION,NO MATCHING DETECTION,
+455096220,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.127 (above 1% validation threshold)  |  ALREADY KNOWN: 489.01 [KP]",LARGE COMPANION,1.2108493375316507
+121660904,75,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass) with flags (unresolved_neighbours); TRICERATOPS FPP=0.297 (above 1% validation threshold)  |  ALREADY KNOWN: 4431.01 [KP]",LARGE COMPANION,1.6976632293974574
+353939279,75,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+350141132,61,impostor,FALSE POSITIVE: eclipsing-binary indicators (radius)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,2.9889942218382286
+218795833,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 519.01 [CP]",LARGE COMPANION,1.0742284460076252
+387259626,75,impostor,"INCOMPLETE: passes the tests that ran, but missing TRICERATOPS with flags (secondary, binarity); large companion  |  NOT CHECKED: pixel, TRICERATOPS  |  ALREADY KNOWN: 1455.01 [APC]",INCOMPLETE,1.6841115123803605
+38423705,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+268301217,61,planet,"WEAK PLANET CANDIDATE; large companion; TRICERATOPS FPP=0.76 > 0.5 disfavours a planet  |  ALREADY KNOWN: 1937.01 [CP], 268301217.01 [nan]",WEAK PLANET CANDIDATE,1.3148591815448274
+415528958,61,impostor,NO MATCHING DETECTION,NO MATCHING DETECTION,
+272672133,75,impostor,PLANET CANDIDATE; TRICERATOPS FPP=0.093 (above 1% validation threshold)  |  ALREADY KNOWN: 1765.01 [PC],PLANET CANDIDATE,0.5122700578173096
+455135327,61,planet,"LARGE COMPANION (planet, brown dwarf or low-mass star; needs RV mass); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  ALREADY KNOWN: 490.01 [KP]",LARGE COMPANION,1.4331650096494641
+258923466,75,impostor,"FALSE POSITIVE: eclipsing-binary indicators (odd_even, radius)  |  not in ExoFOP TOI/CTOI lists (local copy)",FALSE POSITIVE,6.883774799937721
+389667572,61,impostor,FALSE POSITIVE: signal not on target star (likely nearby eclipsing binary)  |  not in ExoFOP TOI/CTOI lists (local copy),FALSE POSITIVE,1.40224560406871

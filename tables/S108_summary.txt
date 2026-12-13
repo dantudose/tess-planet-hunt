@@ -1,0 +1,113 @@
+=== Sector 108 scan: 10802 stars processed
+   stages: {'tls': 10798, 'error': 4}
+   TCEs: 552
+   known TOIs (P 0.5-13 d) among scanned stars: 264; recovered 178
+   ... of which 'easy' (P<9 d, depth>1000 ppm): 211; recovered 165
+   missed easy TOIs (investigate):
+     tic     TOI  Period (days)  Depth (ppm) stage  bls_sde    tls_P   tls_sde   tls_snr
+31142436 7047.01       5.272967  1177.000000   tls 6.053805 5.271724 10.151829  6.246910
+29918916  852.01       4.943336  2010.000000   tls 5.051230 4.953022  6.470673 11.398274
+29960110 1201.01       2.491977  2093.959420   tls 5.248861 2.492556  8.809446 10.060103
+44745133 1911.01       7.818143  3650.000000   tls 5.078959 7.810867  5.744033  9.516561
+44791617 2701.01       2.169466  1780.000000   tls 4.431065 6.617477  5.399474  6.350627
+44792534  954.01       3.684970  2070.000000   tls 6.908265 3.682638  7.712805 31.172722
+44898913 4306.01       2.729905  7427.724966   tls 4.245070 3.501475  5.630759  4.340653
+47601197 2350.01       8.625177  1690.000000   tls 7.674729 8.613096 16.091439 22.057770
+47601197 2350.02       4.871409  1180.000000   tls 7.674729 8.613096 16.091439 22.057770
+51830822 2727.01       0.671163  2330.000000   tls 7.767904 4.685714  4.150107  4.057317
+52689469 2502.01       3.141382  5433.034873   tls 6.171496 3.148495  8.801783 11.946250
+52976395 2765.01       1.019102  2230.000000   tls 6.141716 1.018967  7.928691  8.705382
+53122063 2764.01       2.276734  3620.000000   tls 3.421868 2.276743  4.269135  9.574189
+66242670 6453.01       6.868847  4404.000000   tls 7.091254 6.879357  8.467108  8.828462
+98159959 6424.01       2.039683  4429.000000   tls 4.610198 2.042497  5.436151  5.380613
+
+=== Injection-recovery: 399 injections
+   completeness (TLS only):
+P_bin       (0.5, 2.0] (2.0, 5.0] (5.0, 13.0]
+rp_bin                                       
+(0.7, 1.25]       0.02   0.023256         0.0
+(1.25, 2.0]   0.107143   0.035714    0.038462
+(2.0, 3.0]      0.3125   0.210526      0.0625
+(3.0, 4.0]        0.65   0.416667      0.3125
+(4.0, 6.0]    0.714286   0.576923    0.173913
+   completeness (with BLS pre-filter):
+P_bin       (0.5, 2.0] (2.0, 5.0] (5.0, 13.0]
+rp_bin                                       
+(0.7, 1.25]       0.02   0.023256         0.0
+(1.25, 2.0]   0.107143   0.035714    0.038462
+(2.0, 3.0]      0.3125   0.210526      0.0625
+(3.0, 4.0]        0.65   0.416667      0.3125
+(4.0, 6.0]    0.714286   0.576923    0.173913
+   completeness, QUIET stars (rms < 1000 ppm per 2-min cadence), n=256   [cell counts in brackets]
+P_bin       (0.5, 2.0] (2.0, 5.0] (5.0, 13.0]
+rp_bin                                       
+(0.7, 1.25]  0.03 [32]  0.03 [31]    0.0 [21]
+(1.25, 2.0]  0.17 [18]  0.06 [18]   0.08 [13]
+(2.0, 3.0]   0.43 [21]  0.27 [15]    0.0 [12]
+(3.0, 4.0]   0.75 [16]   0.33 [6]   0.27 [11]
+(4.0, 6.0]   0.83 [18]  0.82 [11]   0.31 [13]
+   completeness, VARIABLE/faint stars (rms >= 1000 ppm), n=143   [cell counts in brackets]
+P_bin       (0.5, 2.0] (2.0, 5.0] (5.0, 13.0]
+rp_bin                                       
+(0.7, 1.25]   0.0 [18]   0.0 [12]    0.0 [11]
+(1.25, 2.0]   0.0 [10]   0.0 [10]    0.0 [13]
+(2.0, 3.0]   0.09 [11]    0.0 [4]    0.25 [4]
+(3.0, 4.0]    0.25 [4]    0.5 [6]     0.4 [5]
+(4.0, 6.0]    0.5 [10]   0.4 [15]    0.0 [10]
+   planets lost by the BLS pre-filter: 0 of 84 TLS recoveries
+
+=== Vetting: 567 signals vetted
+label
+FALSE POSITIVE                  233
+UNRELIABLE                      140
+PLANET CANDIDATE                124
+WEAK PLANET CANDIDATE            43
+LIKELY NEARBY FALSE POSITIVE     27
+
+   planet candidates: 167  (already known: 139, NOT in ExoFOP: 28)
+        tic        P     depth_ppm  Rp_earth                                              flags                                                                                                                                                                                                                                                                                                                       label
+  322900369 3.127725   5835.279757 20.567875                                                                                                                                                                                                                                                                                    PLANET CANDIDATE  |  NOT CHECKED: TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+  166806344 4.847143   9973.518956 13.007218                                                                                                                                                                                                                                                          PLANET CANDIDATE; TRICERATOPS FPP=0.442 (above 1% validation threshold)  |  not in ExoFOP TOI/CTOI lists (local copy)
+    1308855 0.638621    119.308014       NaN                                                                                                                                                                                                           WEAK PLANET CANDIDATE; TRICERATOPS FPP=0.89 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density, pixel_centroid  |  not in ExoFOP TOI/CTOI lists (local copy)
+   78893174 8.211862    912.052874  2.217133                                                                                                                                                                                                                                                            WEAK PLANET CANDIDATE; TRICERATOPS FPP=0.62 > 0.5 disfavours a planet  |  not in ExoFOP TOI/CTOI lists (local copy)
+  144653213 0.738348   5805.680081  2.624959                                           binarity                                                                   PLANET CANDIDATE with flags (binarity); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  not in ExoFOP TOI/CTOI lists (local copy)
+   81404416 1.137051 692541.933085       NaN                                           binarity                                  PLANET CANDIDATE with flags (binarity); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+    1223040 0.845694  11227.587340  3.852076                                            density                                                                                                                                                                                    WEAK PLANET CANDIDATE with flags (density); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  not in ExoFOP TOI/CTOI lists (local copy)
+  189017508 1.111273   5315.984580  2.144958                                            density                                                                                                                                                                                    WEAK PLANET CANDIDATE with flags (density); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  not in ExoFOP TOI/CTOI lists (local copy)
+  423703638 1.116450  11238.510380  2.660343                                  density,detection                                                                                                                                                                       PLANET CANDIDATE with flags (density, detection); TRICERATOPS FPP=0.314 (above 1% validation threshold)  |  not in ExoFOP TOI/CTOI lists (local copy)
+  139680713 0.832360  49188.725356       NaN                                          detection                                                                                                                                                 WEAK PLANET CANDIDATE with flags (detection); TRICERATOPS FPP=0.82 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+   72652829 1.306539    691.430731  4.759627                                          detection                                                                                                                                                                                PLANET CANDIDATE with flags (detection); TRICERATOPS FPP=0.468 (above 1% validation threshold)  |  not in ExoFOP TOI/CTOI lists (local copy)
+  743819583 0.667341  78458.881583       NaN                                          detection                                                                                                                                                 WEAK PLANET CANDIDATE with flags (detection); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+  178857554 1.039868    629.142503       NaN                                          detection                                                                                                                                 WEAK PLANET CANDIDATE with flags (detection); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density, pixel_centroid  |  not in ExoFOP TOI/CTOI lists (local copy)
+  651396126 0.683602 563624.079943       NaN                                          detection                                                                                                                                                 WEAK PLANET CANDIDATE with flags (detection); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+   36756798 0.741748 574202.257373       NaN                                          secondary                                                                                                                                               PLANET CANDIDATE with flags (secondary); TRICERATOPS FPP=0.320 (above 1% validation threshold)  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+     594723 2.050654  16788.643693 15.808311                                          secondary                                                                                                                                                                                PLANET CANDIDATE with flags (secondary); TRICERATOPS FPP=0.081 (above 1% validation threshold)  |  not in ExoFOP TOI/CTOI lists (local copy)
+  178242590 1.301693  18137.913720 20.208690                                 secondary,binarity                                                                                       PLANET CANDIDATE with flags (secondary, binarity); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-resolution imaging / follow-up)  |  not in ExoFOP TOI/CTOI lists (local copy)
+   36756798 0.635594 597808.053097       NaN                                secondary,detection                                                                                                                                      WEAK PLANET CANDIDATE with flags (secondary, detection); TRICERATOPS FPP=0.94 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+  299178185 0.624970   7812.365300  2.838062 secondary,detection,binarity,unresolved_neighbours                      PLANET CANDIDATE with flags (secondary, detection, binarity, unresolved_neighbours); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  not in ExoFOP TOI/CTOI lists (local copy)
+  178288581 5.239287  41987.632931       NaN                                    secondary,shape                                                                                                                                                                  PLANET CANDIDATE with flags (secondary, shape)  |  NOT CHECKED: radius, density, pixel_centroid, TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+   32498450 0.655666 705049.074546       NaN                                    secondary,shape                                                                                                                                          WEAK PLANET CANDIDATE with flags (secondary, shape); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+  121048789 1.287765   4457.761373 22.307831                                     shape,binarity                                                                                                                                                                                                    PLANET CANDIDATE with flags (shape, binarity)  |  NOT CHECKED: TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+  146559012 2.640539 175193.777576 22.087544               shape,binarity,unresolved_neighbours            PLANET CANDIDATE with flags (shape, binarity, unresolved_neighbours); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  NOT CHECKED: density  |  not in ExoFOP TOI/CTOI lists (local copy)
+  143209291 0.736723  11616.335066  8.631056      shape,density,detection,unresolved_neighbours                                                                                                                                           WEAK PLANET CANDIDATE with flags (shape, density, detection, unresolved_neighbours); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  not in ExoFOP TOI/CTOI lists (local copy)
+  322897154 0.682106 121625.715000       NaN                                    shape,detection                                                                                                                                                                                  PLANET CANDIDATE with flags (shape, detection)  |  NOT CHECKED: radius, density, TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+  178857554 0.693253    512.804755       NaN                                    shape,detection                                                                                                                          WEAK PLANET CANDIDATE with flags (shape, detection); TRICERATOPS FPP=1.00 > 0.5 disfavours a planet  |  NOT CHECKED: radius, density, pixel_centroid  |  not in ExoFOP TOI/CTOI lists (local copy)
+   62424170 0.627584   1313.657152 11.561739     shape,detection,binarity,unresolved_neighbours PLANET CANDIDATE with flags (shape, detection, binarity, unresolved_neighbours); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  NOT CHECKED: density  |  not in ExoFOP TOI/CTOI lists (local copy)
+10000597055 2.674624  12192.374922       NaN                              unresolved_neighbours                     PLANET CANDIDATE with flags (unresolved_neighbours); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DEB', 'DEBx2P', 'DTP', 'EB', 'EBx2P', 'PEB', 'PEBx2P', 'PTP', 'SEB', 'SEBx2P', 'STP', 'TP'])  |  NOT CHECKED: radius, density  |  not in ExoFOP TOI/CTOI lists (local copy)
+
+=== GATE detail, per vetted signal (not the verdict)
+   known planets kept:        49/50 = 98%   (per signal; verdict below)
+      lost: TIC 178155732: FALSE POSITIVE: eclipsing-binary indicators (secondary)  |  ALREADY KNOWN: 396.01 [CP]
+   impostors clean candidate: 8/80 = 10%   (per signal; verdict below)
+      leaked (TESS EB cat): TIC 178242590: PLANET CANDIDATE with flags (secondary, binarity); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT valida
+      leaked (TFOP FP): TIC 172464366: PLANET CANDIDATE with flags (binarity); TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (valida
+      leaked (TESS EB cat): TIC 268529943: PLANET CANDIDATE; TRICERATOPS FPP=0.0000 below 1% -- statistically favoured, NOT validated (validation also needs high-r
+      leaked (TESS EB cat): TIC 121048789: PLANET CANDIDATE with flags (shape, binarity)  |  NOT CHECKED: TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+      leaked (TESS EB cat): TIC 52280468: PLANET CANDIDATE with flags (shape, binarity); TRICERATOPS not reported (scenarios missing: ['BEB', 'BEBx2P', 'BTP', 'DE
+      leaked (TESS EB cat): TIC 1449640: PLANET CANDIDATE with flags (secondary, binarity)  |  NOT CHECKED: TRICERATOPS  |  ALREADY KNOWN: 446.01 [APC]
+      leaked (TESS EB cat): TIC 322900369: PLANET CANDIDATE  |  NOT CHECKED: TRICERATOPS  |  not in ExoFOP TOI/CTOI lists (local copy)
+      leaked (TESS EB cat): TIC 146559012: PLANET CANDIDATE with flags (shape, binarity, unresolved_neighbours); TRICERATOPS not reported (scenarios missing: ['BEB
+
+=== GATE VERDICT per TCE (use this one; the block above counts only signals already vetted)
+   planets labelled PLANET or WEAK: 48 of 48, 0 not vetted -> 100.0% to 100.0%  -> PASS
+   impostors labelled clean PLANET CANDIDATE: 8 of 79, 0 not vetted -> 10.1% to 10.1%  -> FAIL
